@@ -1,5 +1,3 @@
-# Compilation & Build Guide
-
 Follow these steps to compile the script into a standalone .exe file using PyInstaller.
 
 **Step 1: Install Required Packages**  
