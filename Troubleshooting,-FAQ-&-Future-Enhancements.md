@@ -1,5 +1,3 @@
-# Troubleshooting, FAQ & Future Enhancements
-
 This page provides solutions for common issues, frequently asked questions, and ideas for future improvements.
 
 ## Troubleshooting
