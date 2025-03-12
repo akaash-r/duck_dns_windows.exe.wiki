@@ -1,5 +1,3 @@
-# DuckDNS Updater - Overview
-
 Welcome to the DuckDNS Updater Wiki! This project provides a simple graphical application to update your DuckDNS record periodically using a Tkinter-based GUI. It leverages multi-threading to perform background updates without freezing the user interface.
 
 ## Key Features
